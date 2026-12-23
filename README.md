@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Peter I. Kruse. Machine learning for biology. Beside the name, a random walk explores a gene-style network and highlights one module.">
 </picture>
 
-I'm a Ph.D. student in Data Science and Engineering at the **University of Tennessee**, doing my research at **Oak Ridge National Laboratory**. I build deep learning models for biological data, including gene networks, crop genomes, and plant images. I graduated from **Juniata College** in 2022.
+I'm a Ph.D. candidate in Data Science and Engineering at the **University of Tennessee**, doing my research at **Oak Ridge National Laboratory**. I build deep learning models for biological data, including gene networks, crop genomes, and plant images. I graduated from **Juniata College** in 2022.
 
 If you'd like to collaborate, [send me an email](mailto:peter.ingraham.kruse@gmail.com). My papers are on [Google Scholar](https://scholar.google.com/citations?hl=en&user=WLYyCBEAAAAJ), and there's more about me on [my website](https://pikruse.github.io/).
 
@@ -20,7 +20,7 @@ If you'd like to collaborate, [send me an email](mailto:peter.ingraham.kruse@gma
   <a href="https://www.python.org"><img src="https://github.com/devicons/devicon/raw/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"></a>&nbsp;&nbsp;
   <a href="https://www.r-project.org"><img src="https://github.com/devicons/devicon/raw/master/icons/r/r-original.svg" alt="R" title="R" width="40" height="40"></a>&nbsp;&nbsp;
   <a href="https://pytorch.org"><img src="https://github.com/devicons/devicon/raw/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://scikit-learn.org"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" alt="scikit-learn" title="scikit-learn" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://scikit-learn.org"><img src="https://api.iconify.design/simple-icons/scikitlearn.svg?color=%23f7931e" alt="scikit-learn" title="scikit-learn" width="40" height="40"></a>&nbsp;&nbsp;
   <a href="https://opencv.org"><img src="https://github.com/devicons/devicon/raw/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="40" height="40"></a>&nbsp;&nbsp;
   <a href="https://www.linux.org"><img src="https://github.com/devicons/devicon/raw/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40"></a>&nbsp;&nbsp;
   <a href="https://www.latex-project.org"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/file-icons/latex.svg?color=%23c9d1d9"><img src="https://api.iconify.design/file-icons/latex.svg?color=%231f2328" alt="LaTeX" title="LaTeX" width="40" height="40"></picture></a>&nbsp;&nbsp;
