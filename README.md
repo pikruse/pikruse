@@ -12,7 +12,7 @@ If you'd like to collaborate, [send me an email](mailto:peter.ingraham.kruse@gma
 - **[MENTOR-RL](https://github.com/Jacobson-CompSysBio/mentor-rl)** trains language models to reason about groups of genes, using tools to explore biological networks. It runs on the Frontier supercomputer.
 - **[GP-Transformer](https://github.com/Jacobson-CompSysBio/GP-Transformer)** predicts maize yield from a hybrid's genes and the field it grows in, for the Genomes to Fields competition.
 - **[Pennycress U-Net](https://github.com/pikruse/pennycress-unet)** segments images of pennycress pods into wing, envelope, and seed so each part can be measured.
-- **[Runout](https://github.com/pikruse/beat-uploader)** is for fun: it turns a beat into an audio-reactive video and uploads it to YouTube and BeatStars.
+- **[PostProcess](https://github.com/pikruse/beat-uploader)** is for fun: it turns a beat into an audio-reactive video and uploads it to YouTube and BeatStars.
 
 ## Languages, tools, and frameworks
 
